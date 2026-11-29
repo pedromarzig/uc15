@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bg-fundo {
+    min-height: 100vh;
+    background-image: url("../img/imagem.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-formulario {
+    max-width: 520px !important;
+    background-color: rgba(32, 32, 34, 0.72);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+.title {
+    background-color: #0000ff;
+    color: #ffffff;
+    min-height: 54px;
+    padding: 10px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 0 12px 2px rgba(255, 60, 0, 0.55);
+}
+
+.title h1 {
+    font-size: 1.35rem !important;
+    font-weight: 600;
+}
+
+.card-formulario .form-label,
+.card-formulario .form-check-label {
+    color: #ffffff !important;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.card-formulario .form-text {
+    color: #e4e4e7 !important;
+    font-size: 0.72rem;
+}
+
+.linha-campo {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.rotulo-campo {
+    width: 115px;
+    flex-shrink: 0;
+    padding-top: 4px;
+    line-height: 1.25;
+}
+
+.conteudo-campo {
+    flex: 1;
+    max-width: 310px;
+}
+
+.campo-ddd {
+    width: 68px;
+    flex-shrink: 0;
+}
+
+.card-formulario .form-control,
+.card-formulario .form-select {
+    font-size: 0.85rem;
+    padding: 5px 8px;
+    border-radius: 3px;
+}
+
+.card-formulario .form-select {
+    background-color: #d9d9d9;
+    color: #222222;
+}
+
+.btn-enviar {
+    background-color: #36a298;
+    color: #ffffff !important;
+    border: none;
+    border-radius: 5px;
+    min-width: 135px;
+    font-size: 0.85rem;
+}
+
+.btn-enviar:hover {
+    background-color: #2b887f;
+}
+
+@media (max-width: 576px) {
+    .linha-campo {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .rotulo-campo {
+        width: auto;
+        padding-top: 0;
+    }
+
+    .conteudo-campo {
+        max-width: 100%;
+    }
+}
